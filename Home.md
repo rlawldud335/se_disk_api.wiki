@@ -1,11 +1,11 @@
 ## Rules
 ### 개발 방법론
-- [ 애자일 ](https://github.com/rlawldud335/changyung1/wiki/애자일)
-- [ 스크럼 ](https://github.com/rlawldud335/changyung1/wiki/스크럼)
+- [ 애자일 ](https://github.com/rlawldud335/se_disk_api/wiki/애자일)
+- [ 스크럼 ](https://github.com/rlawldud335/se_disk_api/wiki/스크럼)
 ### 프로젝트 룰
-- [ 프로젝트 룰 ](https://github.com/rlawldud335/changyung1/wiki/프로젝트-룰)
+- [ 프로젝트 룰 ](https://github.com/rlawldud335/se_disk_api/wiki/프로젝트-룰)
 ### 기술스택
-- [ 기술스택 ](https://github.com/rlawldud335/changyung1/wiki/기술스택)
+- [ 기술스택 ](https://github.com/rlawldud335/se_disk_api/wiki/기술스택)
 
 
 ## Planning
@@ -23,29 +23,29 @@
 - [ API 문서 ](https://docs.google.com/spreadsheets/d/167prJ5_aOq_FC4qzMQ7vGk4gASbzzkiItw6NLisDahI/edit#gid=0)
 
 ## Meeting
-- [ 7월24일 ](https://github.com/rlawldud335/changyung1/wiki/7월24일)
-- [ 7월26일 ](https://github.com/rlawldud335/changyung1/wiki/7월26일)
-- [ 7월29일 ](https://github.com/rlawldud335/changyung1/wiki/7월29일)
-- [ 8월2일 ](https://github.com/rlawldud335/changyung1/wiki/8월2일)
-- [ 8월3일 ](https://github.com/rlawldud335/changyung1/wiki/8월3일)
-- [ 8월5일 ](https://github.com/rlawldud335/changyung1/wiki/8월5일)
-- [ 8월11일 ](https://github.com/rlawldud335/changyung1/wiki/8월11일)
-- [ 8월18일 ](https://github.com/rlawldud335/changyung1/wiki/8월18일)
-- [ 8월31일-김성렬교수세부상담](https://github.com/rlawldud335/changyung1/wiki/8월31일-김성렬교수세부상담)
-- [ 8월31일 ](https://github.com/rlawldud335/changyung1/wiki/8월31일)
-- [ 9월1일 ](https://github.com/rlawldud335/changyung1/wiki/9월1일)
-- [ 9월2일-김성렬교수세부상담 ](https://github.com/rlawldud335/changyung1/wiki/9월2일-김성렬교수세부상담)
-- [ 9월3일 ](https://github.com/rlawldud335/changyung1/wiki/9월3일)
-- [ 9월5일 ](https://github.com/rlawldud335/changyung1/wiki/9월5일)
-- [ 9월6일-김성렬교수세부상담 ](https://github.com/rlawldud335/changyung1/wiki/9월6일-김성렬교수세부상담)
-- [ 9월25일 ](https://github.com/rlawldud335/changyung1/wiki/9월25일)
-- [ 9월27일 ](https://github.com/rlawldud335/changyung1/wiki/9월27일)
+- [ 7월24일 ](https://github.com/rlawldud335/se_disk_api/wiki/7월24일)
+- [ 7월26일 ](https://github.com/rlawldud335/se_disk_api/wiki/7월26일)
+- [ 7월29일 ](https://github.com/rlawldud335/se_disk_api/wiki/7월29일)
+- [ 8월2일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월2일)
+- [ 8월3일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월3일)
+- [ 8월5일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월5일)
+- [ 8월11일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월11일)
+- [ 8월18일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월18일)
+- [ 8월31일-김성렬교수세부상담](https://github.com/rlawldud335/se_disk_api/wiki/8월31일-김성렬교수세부상담)
+- [ 8월31일 ](https://github.com/rlawldud335/se_disk_api/wiki/8월31일)
+- [ 9월1일 ](https://github.com/rlawldud335/se_disk_api/wiki/9월1일)
+- [ 9월2일-김성렬교수세부상담 ](https://github.com/rlawldud335/se_disk_api/wiki/9월2일-김성렬교수세부상담)
+- [ 9월3일 ](https://github.com/rlawldud335/se_disk_api/wiki/9월3일)
+- [ 9월5일 ](https://github.com/rlawldud335/se_disk_api/wiki/9월5일)
+- [ 9월6일-김성렬교수세부상담 ](https://github.com/rlawldud335/se_disk_api/wiki/9월6일-김성렬교수세부상담)
+- [ 9월25일 ](https://github.com/rlawldud335/se_disk_api/wiki/9월25일)
+- [ 9월27일 ](https://github.com/rlawldud335/se_disk_api/wiki/9월27일)
 
 ## Study
 ### 토요세미나
-- [ 1주차 ](https://github.com/rlawldud335/changyung1/wiki/1주차)
-- [ 2주차 ](https://github.com/rlawldud335/changyung1/wiki/2주차)
-- [ 3주차 ](https://github.com/rlawldud335/changyung1/wiki/3주차)
+- [ 1주차 ](https://github.com/rlawldud335/se_disk_api/wiki/1주차)
+- [ 2주차 ](https://github.com/rlawldud335/se_disk_api/wiki/2주차)
+- [ 3주차 ](https://github.com/rlawldud335/se_disk_api/wiki/3주차)
 
 
 ## Sprint Planning Meeting( 각 스프린트 마다 완성할 제품의 목표와 작업목록 작성 )
@@ -58,7 +58,7 @@
 
 ## Daily Scrum Meeting(이틀에 한번 어제한일/오늘할일/장애현상 작성)
 ### #1 스프린트 DSM(9월20일 ~ 10월3일)
-- [ DSM 9월25일 ](https://github.com/rlawldud335/changyung1/wiki/DSM_9월_25일)
-- [ DSM 9월28일 ](https://github.com/rlawldud335/changyung1/wiki/DSM_9월_28일)
-- [ DSM 9월30일 ](https://github.com/rlawldud335/changyung1/wiki/DSM_9월_30일)
-- [ DSM 10월2일 ](https://github.com/rlawldud335/changyung1/wiki/DSM_10월_2일)
+- [ DSM 9월25일 ](https://github.com/rlawldud335/se_disk_api/wiki/DSM_9월_25일)
+- [ DSM 9월28일 ](https://github.com/rlawldud335/se_disk_api/wiki/DSM_9월_28일)
+- [ DSM 9월30일 ](https://github.com/rlawldud335/se_disk_api/wiki/DSM_9월_30일)
+- [ DSM 10월2일 ](https://github.com/rlawldud335/se_disk_api/wiki/DSM_10월_2일)
